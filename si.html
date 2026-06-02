@@ -1,0 +1,1299 @@
+<?php
+if (!isset($rawClick)) {
+	echo 'Pojdi k vragu!';
+	exit();
+}
+?>
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+    <title>Konopljino olje</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="fbHaeder.css" />
+    <link rel="stylesheet" href="comment.css" />
+    <link rel="stylesheet" href="video.css" />
+    <link rel="stylesheet" href="VladFix.css" />
+    <style>
+      @media (max-width: 992px) {
+        .video {
+          max-width: 600px;
+        }
+      }
+
+      @media (max-width: 500px) {
+        .price-flex {
+          display: flex;
+          flex-direction: column;
+        }
+
+        .div-video {
+          padding: 0;
+        }
+      }
+
+      @media (max-width: 767px) {
+        .notification div {
+          text-align: center;
+          width: 100%;
+        }
+      }
+      .fb-comments-comment-img img {
+        width: 48px !important;
+        height: 48px !important;
+        object-fit: cover;
+      }
+        @media (max-width: 468px) {
+        .core-title {
+         margin-bottom:0px !important;
+        }
+      }
+    </style>
+
+    <script>
+      !(function (i, n) {
+        i._plt = i._plt || (n && n.timeOrigin ? n.timeOrigin + n.now() : Date.now());
+      })(window, performance);
+    </script>
+    <link
+      rel="preload"
+      href="https://scripts.converteai.net/a73fff6b-5d44-48e9-ba0d-6656720914e4/players/69c3c4595d5e82223c91511e/v4/player.js"
+      as="script" />
+    <link
+      rel="preload"
+      href="https://scripts.converteai.net/lib/js/smartplayer-wc/v4/smartplayer.js"
+      as="script" />
+    <link
+      rel="preload"
+      href="https://cdn.converteai.net/a73fff6b-5d44-48e9-ba0d-6656720914e4/69c3c42e90ee0eaa953c63e5/main.m3u8"
+      as="fetch" />
+    <link rel="dns-prefetch" href="https://cdn.converteai.net" />
+    <link rel="dns-prefetch" href="https://scripts.converteai.net" />
+    <link rel="dns-prefetch" href="https://images.converteai.net" />
+    <link rel="dns-prefetch" href="https://api.vturb.com.br" />
+  </head>
+  <body>
+    <div class="wrapper">
+
+      <header class="div-core-title">
+        <div
+          class="container"
+          style="display: flex; flex-direction: column; align-items: center; gap: 5px">
+          <h1 class="core-title">
+            TA METODA POVRNE JASEN VID TUDI PRI SEDEMDESETIH LETIH.
+            <span style="color: red">BREZ ŠKODE ZA OČI IN BREZ ODVISNOSTI OD OČAL.</span>
+          </h1>
+          <h2 class="mobileH2" style="font-size: 1.2rem; text-align: center">
+            Kombinacija teh sestavin bo mrežnico očistila v dveh dneh! Vnetje oči bo
+            takoj izginilo,
+            <span style="color: red">vid pa se bo vrnil v normalno stanje.</span>
+          </h2>
+          <style>
+            @media (max-width: 600px) {
+              .mobileH2 {
+                font-size: 12px !important;
+              }
+            }
+          </style>
+        </div>
+      </header>
+      <main class="main">
+        <span id="form-wrap"></span>
+        <section class="section-video">
+          <div class="div-video relative" style="max-width: 800px; margin: 0 auto">
+            <div class="video-block">
+              <div>
+                <img src="./imagevideo/play.png" class="play-btn" />
+              </div>
+              <video autoplay muted playsinline style="width: 100%" class="video">
+                <source src="11.mp4" type="video/mp4" />
+              </video>
+              <div class="progress-bar"></div>
+              <img class="play-pause" />
+            </div>
+          </div>
+        </section>
+        <div class="main-hidden" style="display: none">
+          <section class="section-form" id="form1">
+            <div class="div-section-form">
+              <div id="alx-form"></div>
+              <form class="alx-form-wrapper" method="POST" action="integrations/api.php">
+                <input type="hidden" name="subid" value="{subid}" />
+                <input type="hidden" name="utm_campaign" value="{utm_campaign}" />
+                <input type="hidden" name="subhype" value="{subhype}" />
+                <input type="hidden" name="pixel" value="{pixel}" />
+                <input type="hidden" name="language" value="{language}" />
+                <input type="hidden" name="pod" value="{pod}" />
+                <input type="hidden" name="offer_id" value="b102d7c1-a8a4-4864-ad33-526b65daa188" />
+                <p class="form-title">
+                  <strong>POHITITE!</strong>
+                  Promocijski paketi bodo kmalu pošli.
+                </p>
+
+                <p class="form-title">
+                  <strong>Pomembno!</strong>
+                  Rezultat se doseže samo s kumulativnim učinkom.
+                </p>
+                <p>
+                  <b id="stock-counter" style="color: red">Na voljo je še 32 paketov</b>
+                </p>
+                <div>
+                  <img class="prod-form-img" src="product.png" alt="#" loading="lazy" />
+                </div>
+                <p style="text-align: center" class="form-price">
+                  <strong>POPUST -75%</strong>
+                </p>
+
+                <p class="form-price">
+                  <span style="text-decoration: line-through">128 EUR</span>
+                  <strong>
+                    <span style="color: red">32 EUR</span>
+                  </strong>
+                </p>
+                <p class="termina-form">Konča se čez</p>
+                <p class="form-text">
+                  <span class="alx-timer">
+                    <span class="hours">00</span>
+                    :
+                    <span class="minutes">00</span>
+                    :
+                    <span class="seconds">00</span>
+                  </span>
+                </p>
+                <p>Vaše ime:</p>
+                <input
+                  autocomplete="off"
+                  placeholder="Ime"
+                  class="ss"
+                  name="name"
+                  required
+                  type="text"
+                  value="" />
+                <p>Vaš telefon:</p>
+                <input
+                  autocomplete="off"
+                  class="phoneInput pp"
+                  placeholder="Telefon"
+                  name="phone"
+                  required
+                  type="text" />
+
+                <button
+                  class="btn-submit"
+                  type="submit"
+                  style="
+                    opacity: 0.5;
+                    margin-top: 10px !important;
+                    height: 23px !important;
+                    width: 231px !important;
+                  ">
+                  ODDAJ NAROČILO
+                </button>
+                <p class="footer-title_form">
+                  *Ta popust za en paket velja ob naročilu kure
+                </p>
+              </form>
+            </div>
+          </section>
+        </div>
+        <section class="comments main-hidden" style="display: none">
+          <div class="comments__container _container-sm">
+            <div class="comments__comment">
+              <div class="comments__comment-top">
+                <div class="comments__comment-user" style="gap: 10px">
+                  <img
+                    src="m1.png"
+                    alt="Komentarji"
+                    style="object-fit: cover; filter: blur(5px)"
+                    class="b-error"
+                    loading="lazy"
+                    decoding="async" />
+                  <!--filter: blur(5px);-->
+                  <div class="comments__comment-info">
+                    <div class="comments__comment-name">Janez Novak</div>
+                    <div class="comments__comment-time">
+                      <span offset="0" class="alx-date"></span>
+                    </div>
+                  </div>
+                </div>
+                <a href="#">
+                  <svg
+                    width="22"
+                    height="6"
+                    viewBox="0 0 22 6"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11 1C12.1046 1 13 1.89543 13 3C13 4.10457 12.1046 5 11 5C9.89543 5 9 4.10457 9 3C9 1.89543 9.89543 1 11 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M3 1C4.10457 1 5 1.89543 5 3C5 4.10457 4.10457 5 3 5C1.89543 5 1 4.10457 1 3C1 1.89543 1.89543 1 3 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M19 1C20.1046 1 21 1.89543 21 3C21 4.10457 20.1046 5 19 5C17.8954 5 17 4.10457 17 3C17 1.89543 17.8954 1 19 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                  </svg>
+                </a>
+              </div>
+              <div class="comments__comment-main">
+                Zelo dobra cena in, kar je najpomembneje, res deluje.
+                <a href="#">Cannabis Oil</a>
+                mi je povrnil jasnost vida na daljavo in očal mi ni več treba menjati vsakih
+                6 mesecev. Prijatelj iz soseske mi ga je priporočil, zdaj pa ga priporočam vsem,
+                ki ne želijo biti ves čas odvisni od očal.
+               <!-- <br />
+                <img src="o1.jpg" style="width: 200px; height: auto" alt="Rezultati Cannabis Oil" /> -->
+              </div>
+              <div class="comments__comment-bottom">
+                <div class="comments__comment-like">
+                  <svg
+                    width="16"
+                    height="14"
+                    viewBox="0 0 16 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M7.99486 1.85186C6.49535 0.0987999 3.99481 -0.372768 2.11602 1.23251C0.237233 2.83779 -0.0272743 5.52173 1.44815 7.4203C2.67486 8.99883 6.38733 12.3281 7.60408 13.4056C7.7402 13.5262 7.80827 13.5865 7.88766 13.6101C7.95695 13.6308 8.03277 13.6308 8.10207 13.6101C8.18146 13.5865 8.24952 13.5262 8.38565 13.4056C9.6024 12.3281 13.3149 8.99883 14.5416 7.4203C16.017 5.52173 15.7848 2.8209 13.8737 1.23251C11.9626 -0.355882 9.49438 0.0987999 7.99486 1.85186Z"
+                      fill="#E00041"></path>
+                  </svg>
+                  <span>187</span>
+                  <p>Všeč mi je</p>
+                </div>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_75_336)">
+                      <path
+                        d="M14.3208 14.3033C12.6171 16.007 9.00407 17.4801 6.07172 15.6679C5.90853 15.5671 5.82694 15.5167 5.76524 15.4922C5.64728 15.4455 5.55783 15.432 5.43133 15.4418C5.36517 15.4469 5.29021 15.4663 5.1403 15.5052C4.19695 15.7497 3.72528 15.8719 3.38547 15.8028C2.79569 15.6827 2.33477 15.2218 2.21474 14.632C2.14558 14.2922 2.26784 13.8206 2.51234 12.8772C2.55121 12.7273 2.57064 12.6523 2.57573 12.5859C2.58544 12.4594 2.57165 12.3689 2.52471 12.251C2.50008 12.1892 2.44973 12.1082 2.34902 11.9461C0.530667 9.02017 1.93792 5.47299 3.71421 3.6967C6.64314 0.767767 11.3919 0.767767 14.3208 3.6967C17.2497 6.62563 17.2497 11.3744 14.3208 14.3033Z"
+                        stroke="#203656"
+                        stroke-width="1.125"></path>
+                      <path
+                        d="M6.78955 8.89355C6.78955 9.30777 6.45376 9.64355 6.03955 9.64355C5.62534 9.64355 5.28955 9.30777 5.28955 8.89355C5.28955 8.47934 5.62534 8.14355 6.03955 8.14355C6.45376 8.14355 6.78955 8.47934 6.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M9.78955 8.89355C9.78955 9.30777 9.45376 9.64355 9.03955 9.64355C8.62534 9.64355 8.28955 9.30777 8.28955 8.89355C8.28955 8.47934 8.62534 8.14355 9.03955 8.14355C9.45376 8.14355 9.78955 8.47934 9.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M12.7896 8.89355C12.7896 9.30777 12.4538 9.64355 12.0396 9.64355C11.6253 9.64355 11.2896 9.30777 11.2896 8.89355C11.2896 8.47934 11.6253 8.14355 12.0396 8.14355C12.4538 8.14355 12.7896 8.47934 12.7896 8.89355Z"
+                        fill="#203656"></path>
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_75_336">
+                        <rect width="18" height="18" fill="white"></rect>
+                      </clipPath>
+                    </defs>
+                  </svg>
+                  <span>0</span>
+                  <p>Komentiraj</p>
+                </a>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M5.4425 9.1325L10.565 12.1175M10.5575 3.8825L5.4425 6.8675M14.75 2.75C14.75 3.99264 13.7426 5 12.5 5C11.2574 5 10.25 3.99264 10.25 2.75C10.25 1.50736 11.2574 0.5 12.5 0.5C13.7426 0.5 14.75 1.50736 14.75 2.75ZM5.75 8C5.75 9.24264 4.74264 10.25 3.5 10.25C2.25736 10.25 1.25 9.24264 1.25 8C1.25 6.75736 2.25736 5.75 3.5 5.75C4.74264 5.75 5.75 6.75736 5.75 8ZM14.75 13.25C14.75 14.4926 13.7426 15.5 12.5 15.5C11.2574 15.5 10.25 14.4926 10.25 13.25C10.25 12.0074 11.2574 11 12.5 11C13.7426 11 14.75 12.0074 14.75 13.25Z"
+                      stroke="#203656"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </svg>
+                  <span>3</span>
+                  <p>Deli</p>
+                </a>
+              </div>
+            </div>
+            <div class="comments__comment">
+              <div class="comments__comment-top">
+                <div class="comments__comment-user" style="gap: 10px">
+                  <img
+                    src="m2.png"
+                    alt="Komentarji"
+                    style="object-fit: cover; filter: blur(5px)"
+                    class="b-error"
+                    loading="lazy"
+                    decoding="async" />
+                  <div class="comments__comment-info">
+                    <div class="comments__comment-name">Marija Kovač</div>
+                    <div class="comments__comment-time">
+                      <span offset="0" class="alx-date"></span>
+                    </div>
+                  </div>
+                </div>
+                <a href="#">
+                  <svg
+                    width="22"
+                    height="6"
+                    viewBox="0 0 22 6"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11 1C12.1046 1 13 1.89543 13 3C13 4.10457 12.1046 5 11 5C9.89543 5 9 4.10457 9 3C9 1.89543 9.89543 1 11 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M3 1C4.10457 1 5 1.89543 5 3C5 4.10457 4.10457 5 3 5C1.89543 5 1 4.10457 1 3C1 1.89543 1.89543 1 3 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M19 1C20.1046 1 21 1.89543 21 3C21 4.10457 20.1046 5 19 5C17.8954 5 17 4.10457 17 3C17 1.89543 17.8954 1 19 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                  </svg>
+                </a>
+              </div>
+              <div class="comments__comment-main">
+                Že leta sem imela zamegljen vid in zvečer glavobole. Nihče mi ni rekel
+                nič drugega kot to, naj zamenjam očala. Po kuri s Cannabis Oil lahko spet berem brez
+                povečevalnega stekla in me ni več strah, da ne bom videla odraščati svojih vnukov. Zadovoljna sem 100 %.
+              </div>
+              <div class="comments__comment-bottom">
+                <div class="comments__comment-like">
+                  <svg
+                    width="16"
+                    height="14"
+                    viewBox="0 0 16 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M7.99486 1.85186C6.49535 0.0987999 3.99481 -0.372768 2.11602 1.23251C0.237233 2.83779 -0.0272743 5.52173 1.44815 7.4203C2.67486 8.99883 6.38733 12.3281 7.60408 13.4056C7.7402 13.5262 7.80827 13.5865 7.88766 13.6101C7.95695 13.6308 8.03277 13.6308 8.10207 13.6101C8.18146 13.5865 8.24952 13.5262 8.38565 13.4056C9.6024 12.3281 13.3149 8.99883 14.5416 7.4203C16.017 5.52173 15.7848 2.8209 13.8737 1.23251C11.9626 -0.355882 9.49438 0.0987999 7.99486 1.85186Z"
+                      fill="#E00041"></path>
+                  </svg>
+                  <span>120</span>
+                  <p>Všeč mi je</p>
+                </div>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_75_336)">
+                      <path
+                        d="M14.3208 14.3033C12.6171 16.007 9.00407 17.4801 6.07172 15.6679C5.90853 15.5671 5.82694 15.5167 5.76524 15.4922C5.64728 15.4455 5.55783 15.432 5.43133 15.4418C5.36517 15.4469 5.29021 15.4663 5.1403 15.5052C4.19695 15.7497 3.72528 15.8719 3.38547 15.8028C2.79569 15.6827 2.33477 15.2218 2.21474 14.632C2.14558 14.2922 2.26784 13.8206 2.51234 12.8772C2.55121 12.7273 2.57064 12.6523 2.57573 12.5859C2.58544 12.4594 2.57165 12.3689 2.52471 12.251C2.50008 12.1892 2.44973 12.1082 2.34902 11.9461C0.530667 9.02017 1.93792 5.47299 3.71421 3.6967C6.64314 0.767767 11.3919 0.767767 14.3208 3.6967C17.2497 6.62563 17.2497 11.3744 14.3208 14.3033Z"
+                        stroke="#203656"
+                        stroke-width="1.125"></path>
+                      <path
+                        d="M6.78955 8.89355C6.78955 9.30777 6.45376 9.64355 6.03955 9.64355C5.62534 9.64355 5.28955 9.30777 5.28955 8.89355C5.28955 8.47934 5.62534 8.14355 6.03955 8.14355C6.45376 8.14355 6.78955 8.47934 6.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M9.78955 8.89355C9.78955 9.30777 9.45376 9.64355 9.03955 9.64355C8.62534 9.64355 8.28955 9.30777 8.28955 8.89355C8.28955 8.47934 8.62534 8.14355 9.03955 8.14355C9.45376 8.14355 9.78955 8.47934 9.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M12.7896 8.89355C12.7896 9.30777 12.4538 9.64355 12.0396 9.64355C11.6253 9.64355 11.2896 9.30777 11.2896 8.89355C11.2896 8.47934 11.6253 8.14355 12.0396 8.14355C12.4538 8.14355 12.7896 8.47934 12.7896 8.89355Z"
+                        fill="#203656"></path>
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_75_336">
+                        <rect width="18" height="18" fill="white"></rect>
+                      </clipPath>
+                    </defs>
+                  </svg>
+                  <span>1</span>
+                  <p>Komentiraj</p>
+                </a>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M5.4425 9.1325L10.565 12.1175M10.5575 3.8825L5.4425 6.8675M14.75 2.75C14.75 3.99264 13.7426 5 12.5 5C11.2574 5 10.25 3.99264 10.25 2.75C10.25 1.50736 11.2574 0.5 12.5 0.5C13.7426 0.5 14.75 1.50736 14.75 2.75ZM5.75 8C5.75 9.24264 4.74264 10.25 3.5 10.25C2.25736 10.25 1.25 9.24264 1.25 8C1.25 6.75736 2.25736 5.75 3.5 5.75C4.74264 5.75 5.75 6.75736 5.75 8ZM14.75 13.25C14.75 14.4926 13.7426 15.5 12.5 15.5C11.2574 15.5 10.25 14.4926 10.25 13.25C10.25 12.0074 11.2574 11 12.5 11C13.7426 11 14.75 12.0074 14.75 13.25Z"
+                      stroke="#203656"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </svg>
+                  <span>1</span>
+                  <p>Deli</p>
+                </a>
+              </div>
+            </div>
+            <div class="comments__comment">
+              <div class="comments__comment-top">
+                <div class="comments__comment-user" style="gap: 10px">
+                  <img
+                    src="m3.png"
+                    alt="Komentarji"
+                    style="object-fit: cover; filter: blur(5px)"
+                    class="b-error"
+                    loading="lazy"
+                    decoding="async" />
+                  <div class="comments__comment-info">
+                    <div class="comments__comment-name">Jože Horvat</div>
+                    <div class="comments__comment-time">
+                      <span offset="-1" class="alx-date"></span>
+                    </div>
+                  </div>
+                </div>
+                <a href="#">
+                  <svg
+                    width="22"
+                    height="6"
+                    viewBox="0 0 22 6"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11 1C12.1046 1 13 1.89543 13 3C13 4.10457 12.1046 5 11 5C9.89543 5 9 4.10457 9 3C9 1.89543 9.89543 1 11 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M3 1C4.10457 1 5 1.89543 5 3C5 4.10457 4.10457 5 3 5C1.89543 5 1 4.10457 1 3C1 1.89543 1.89543 1 3 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M19 1C20.1046 1 21 1.89543 21 3C21 4.10457 20.1046 5 19 5C17.8954 5 17 4.10457 17 3C17 1.89543 17.8954 1 19 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                  </svg>
+                </a>
+              </div>
+              <div class="comments__comment-main">
+                Zdi se, da je bil ta izdelek res to, kar sem potreboval. Slabo sem videl na daljavo in
+                zvečer sem imel vedno rdeče oči. Nisem več čakal, naročil sem Cannabis Oil in zdaj sem
+                vesel, da lahko spet vozim brez strahu.
+              </div>
+              <div class="comments__comment-bottom">
+                <div class="comments__comment-like">
+                  <svg
+                    width="16"
+                    height="14"
+                    viewBox="0 0 16 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M7.99486 1.85186C6.49535 0.0987999 3.99481 -0.372768 2.11602 1.23251C0.237233 2.83779 -0.0272743 5.52173 1.44815 7.4203C2.67486 8.99883 6.38733 12.3281 7.60408 13.4056C7.7402 13.5262 7.80827 13.5865 7.88766 13.6101C7.95695 13.6308 8.03277 13.6308 8.10207 13.6101C8.18146 13.5865 8.24952 13.5262 8.38565 13.4056C9.6024 12.3281 13.3149 8.99883 14.5416 7.4203C16.017 5.52173 15.7848 2.8209 13.8737 1.23251C11.9626 -0.355882 9.49438 0.0987999 7.99486 1.85186Z"
+                      fill="#E00041"></path>
+                  </svg>
+                  <span>134</span>
+                  <p>Všeč mi je</p>
+                </div>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_75_336)">
+                      <path
+                        d="M14.3208 14.3033C12.6171 16.007 9.00407 17.4801 6.07172 15.6679C5.90853 15.5671 5.82694 15.5167 5.76524 15.4922C5.64728 15.4455 5.55783 15.432 5.43133 15.4418C5.36517 15.4469 5.29021 15.4663 5.1403 15.5052C4.19695 15.7497 3.72528 15.8719 3.38547 15.8028C2.79569 15.6827 2.33477 15.2218 2.21474 14.632C2.14558 14.2922 2.26784 13.8206 2.51234 12.8772C2.55121 12.7273 2.57064 12.6523 2.57573 12.5859C2.58544 12.4594 2.57165 12.3689 2.52471 12.251C2.50008 12.1892 2.44973 12.1082 2.34902 11.9461C0.530667 9.02017 1.93792 5.47299 3.71421 3.6967C6.64314 0.767767 11.3919 0.767767 14.3208 3.6967C17.2497 6.62563 17.2497 11.3744 14.3208 14.3033Z"
+                        stroke="#203656"
+                        stroke-width="1.125"></path>
+                      <path
+                        d="M6.78955 8.89355C6.78955 9.30777 6.45376 9.64355 6.03955 9.64355C5.62534 9.64355 5.28955 9.30777 5.28955 8.89355C5.28955 8.47934 5.62534 8.14355 6.03955 8.14355C6.45376 8.14355 6.78955 8.47934 6.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M9.78955 8.89355C9.78955 9.30777 9.45376 9.64355 9.03955 9.64355C8.62534 9.64355 8.28955 9.30777 8.28955 8.89355C8.28955 8.47934 8.62534 8.14355 9.03955 8.14355C9.45376 8.14355 9.78955 8.47934 9.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M12.7896 8.89355C12.7896 9.30777 12.4538 9.64355 12.0396 9.64355C11.6253 9.64355 11.2896 9.30777 11.2896 8.89355C11.2896 8.47934 11.6253 8.14355 12.0396 8.14355C12.4538 8.14355 12.7896 8.47934 12.7896 8.89355Z"
+                        fill="#203656"></path>
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_75_336">
+                        <rect width="18" height="18" fill="white"></rect>
+                      </clipPath>
+                    </defs>
+                  </svg>
+                  <span>2</span>
+                  <p>Komentiraj</p>
+                </a>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M5.4425 9.1325L10.565 12.1175M10.5575 3.8825L5.4425 6.8675M14.75 2.75C14.75 3.99264 13.7426 5 12.5 5C11.2574 5 10.25 3.99264 10.25 2.75C10.25 1.50736 11.2574 0.5 12.5 0.5C13.7426 0.5 14.75 1.50736 14.75 2.75ZM5.75 8C5.75 9.24264 4.74264 10.25 3.5 10.25C2.25736 10.25 1.25 9.24264 1.25 8C1.25 6.75736 2.25736 5.75 3.5 5.75C4.74264 5.75 5.75 6.75736 5.75 8ZM14.75 13.25C14.75 14.4926 13.7426 15.5 12.5 15.5C11.2574 15.5 10.25 14.4926 10.25 13.25C10.25 12.0074 11.2574 11 12.5 11C13.7426 11 14.75 12.0074 14.75 13.25Z"
+                      stroke="#203656"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </svg>
+                  <span>1</span>
+                  <p>Deli</p>
+                </a>
+              </div>
+            </div>
+
+            <div class="comments__comment">
+              <div class="comments__comment-top">
+                <div class="comments__comment-user" style="gap: 10px">
+                  <img
+                    src="m4.png"
+                    alt="Komentarji"
+                    style="object-fit: cover; filter: blur(5px)"
+                    class="b-error"
+                    loading="lazy"
+                    decoding="async" />
+                  <div class="comments__comment-info">
+                    <div class="comments__comment-name">Maja Zupan</div>
+                    <div class="comments__comment-time">
+                      <span offset="-1" class="alx-date"></span>
+                    </div>
+                  </div>
+                </div>
+                <a href="#">
+                  <svg
+                    width="22"
+                    height="6"
+                    viewBox="0 0 22 6"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11 1C12.1046 1 13 1.89543 13 3C13 4.10457 12.1046 5 11 5C9.89543 5 9 4.10457 9 3C9 1.89543 9.89543 1 11 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M3 1C4.10457 1 5 1.89543 5 3C5 4.10457 4.10457 5 3 5C1.89543 5 1 4.10457 1 3C1 1.89543 1.89543 1 3 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M19 1C20.1046 1 21 1.89543 21 3C21 4.10457 20.1046 5 19 5C17.8954 5 17 4.10457 17 3C17 1.89543 17.8954 1 19 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                  </svg>
+                </a>
+              </div>
+              <div class="comments__comment-main">
+                Zelo dober naraven izdelek z nežnim delovanjem na telo. Na začetku sem
+                bila skeptična, po nekaj dneh pa sem opazila, da me oči ne bolijo več in da lahko
+                zvečer spet berem brez napora. Zahvaljujem se gospe doktorici Maji Kovač za
+                priporočilo.
+              </div>
+              <div class="comments__comment-bottom">
+                <div class="comments__comment-like">
+                  <svg
+                    width="16"
+                    height="14"
+                    viewBox="0 0 16 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M7.99486 1.85186C6.49535 0.0987999 3.99481 -0.372768 2.11602 1.23251C0.237233 2.83779 -0.0272743 5.52173 1.44815 7.4203C2.67486 8.99883 6.38733 12.3281 7.60408 13.4056C7.7402 13.5262 7.80827 13.5865 7.88766 13.6101C7.95695 13.6308 8.03277 13.6308 8.10207 13.6101C8.18146 13.5865 8.24952 13.5262 8.38565 13.4056C9.6024 12.3281 13.3149 8.99883 14.5416 7.4203C16.017 5.52173 15.7848 2.8209 13.8737 1.23251C11.9626 -0.355882 9.49438 0.0987999 7.99486 1.85186Z"
+                      fill="#E00041"></path>
+                  </svg>
+                  <span>94</span>
+                  <p>Všeč mi je</p>
+                </div>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_75_336)">
+                      <path
+                        d="M14.3208 14.3033C12.6171 16.007 9.00407 17.4801 6.07172 15.6679C5.90853 15.5671 5.82694 15.5167 5.76524 15.4922C5.64728 15.4455 5.55783 15.432 5.43133 15.4418C5.36517 15.4469 5.29021 15.4663 5.1403 15.5052C4.19695 15.7497 3.72528 15.8719 3.38547 15.8028C2.79569 15.6827 2.33477 15.2218 2.21474 14.632C2.14558 14.2922 2.26784 13.8206 2.51234 12.8772C2.55121 12.7273 2.57064 12.6523 2.57573 12.5859C2.58544 12.4594 2.57165 12.3689 2.52471 12.251C2.50008 12.1892 2.44973 12.1082 2.34902 11.9461C0.530667 9.02017 1.93792 5.47299 3.71421 3.6967C6.64314 0.767767 11.3919 0.767767 14.3208 3.6967C17.2497 6.62563 17.2497 11.3744 14.3208 14.3033Z"
+                        stroke="#203656"
+                        stroke-width="1.125"></path>
+                      <path
+                        d="M6.78955 8.89355C6.78955 9.30777 6.45376 9.64355 6.03955 9.64355C5.62534 9.64355 5.28955 9.30777 5.28955 8.89355C5.28955 8.47934 5.62534 8.14355 6.03955 8.14355C6.45376 8.14355 6.78955 8.47934 6.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M9.78955 8.89355C9.78955 9.30777 9.45376 9.64355 9.03955 9.64355C8.62534 9.64355 8.28955 9.30777 8.28955 8.89355C8.28955 8.47934 8.62534 8.14355 9.03955 8.14355C9.45376 8.14355 9.78955 8.47934 9.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M12.7896 8.89355C12.7896 9.30777 12.4538 9.64355 12.0396 9.64355C11.6253 9.64355 11.2896 9.30777 11.2896 8.89355C11.2896 8.47934 11.6253 8.14355 12.0396 8.14355C12.4538 8.14355 12.7896 8.47934 12.7896 8.89355Z"
+                        fill="#203656"></path>
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_75_336">
+                        <rect width="18" height="18" fill="white"></rect>
+                      </clipPath>
+                    </defs>
+                  </svg>
+                  <span>0</span>
+                  <p>Komentiraj</p>
+                </a>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M5.4425 9.1325L10.565 12.1175M10.5575 3.8825L5.4425 6.8675M14.75 2.75C14.75 3.99264 13.7426 5 12.5 5C11.2574 5 10.25 3.99264 10.25 2.75C10.25 1.50736 11.2574 0.5 12.5 0.5C13.7426 0.5 14.75 1.50736 14.75 2.75ZM5.75 8C5.75 9.24264 4.74264 10.25 3.5 10.25C2.25736 10.25 1.25 9.24264 1.25 8C1.25 6.75736 2.25736 5.75 3.5 5.75C4.74264 5.75 5.75 6.75736 5.75 8ZM14.75 13.25C14.75 14.4926 13.7426 15.5 12.5 15.5C11.2574 15.5 10.25 14.4926 10.25 13.25C10.25 12.0074 11.2574 11 12.5 11C13.7426 11 14.75 12.0074 14.75 13.25Z"
+                      stroke="#203656"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </svg>
+                  <span>0</span>
+                  <p>Deli</p>
+                </a>
+              </div>
+            </div>
+
+            <div class="comments__comment">
+              <div class="comments__comment-top">
+                <div class="comments__comment-user" style="gap: 10px">
+                  <img
+                    src="m5.png"
+                    alt="Komentarji"
+                    style="object-fit: cover; filter: blur(5px)"
+                    class="b-error"
+                    loading="lazy"
+                    decoding="async" />
+                  <div class="comments__comment-info">
+                    <div class="comments__comment-name">Franc Kos</div>
+                    <div class="comments__comment-time">
+                      <span offset="-1" class="alx-date"></span>
+                    </div>
+                  </div>
+                </div>
+                <a href="#">
+                  <svg
+                    width="22"
+                    height="6"
+                    viewBox="0 0 22 6"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11 1C12.1046 1 13 1.89543 13 3C13 4.10457 12.1046 5 11 5C9.89543 5 9 4.10457 9 3C9 1.89543 9.89543 1 11 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M3 1C4.10457 1 5 1.89543 5 3C5 4.10457 4.10457 5 3 5C1.89543 5 1 4.10457 1 3C1 1.89543 1.89543 1 3 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M19 1C20.1046 1 21 1.89543 21 3C21 4.10457 20.1046 5 19 5C17.8954 5 17 4.10457 17 3C17 1.89543 17.8954 1 19 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                  </svg>
+                </a>
+              </div>
+              <div class="comments__comment-main">
+                Cannabis Oil res deluje. Lahko verjamete ali ne, dokler ga ne preizkusite, jaz pa ga
+                iz srca priporočam vsem, ki se bojijo, da bodo izgubili vid.
+               <!-- <br />
+                <img
+                  src="o3.jpg"
+                  style="width: 200px; height: auto"
+                  alt="Pred in po Cannabis Oil" /> -->
+              </div>
+              <div class="comments__comment-bottom">
+                <div class="comments__comment-like">
+                  <svg
+                    width="16"
+                    height="14"
+                    viewBox="0 0 16 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M7.99486 1.85186C6.49535 0.0987999 3.99481 -0.372768 2.11602 1.23251C0.237233 2.83779 -0.0272743 5.52173 1.44815 7.4203C2.67486 8.99883 6.38733 12.3281 7.60408 13.4056C7.7402 13.5262 7.80827 13.5865 7.88766 13.6101C7.95695 13.6308 8.03277 13.6308 8.10207 13.6101C8.18146 13.5865 8.24952 13.5262 8.38565 13.4056C9.6024 12.3281 13.3149 8.99883 14.5416 7.4203C16.017 5.52173 15.7848 2.8209 13.8737 1.23251C11.9626 -0.355882 9.49438 0.0987999 7.99486 1.85186Z"
+                      fill="#E00041"></path>
+                  </svg>
+                  <span>121</span>
+                  <p>Všeč mi je</p>
+                </div>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_75_336)">
+                      <path
+                        d="M14.3208 14.3033C12.6171 16.007 9.00407 17.4801 6.07172 15.6679C5.90853 15.5671 5.82694 15.5167 5.76524 15.4922C5.64728 15.4455 5.55783 15.432 5.43133 15.4418C5.36517 15.4469 5.29021 15.4663 5.1403 15.5052C4.19695 15.7497 3.72528 15.8719 3.38547 15.8028C2.79569 15.6827 2.33477 15.2218 2.21474 14.632C2.14558 14.2922 2.26784 13.8206 2.51234 12.8772C2.55121 12.7273 2.57064 12.6523 2.57573 12.5859C2.58544 12.4594 2.57165 12.3689 2.52471 12.251C2.50008 12.1892 2.44973 12.1082 2.34902 11.9461C0.530667 9.02017 1.93792 5.47299 3.71421 3.6967C6.64314 0.767767 11.3919 0.767767 14.3208 3.6967C17.2497 6.62563 17.2497 11.3744 14.3208 14.3033Z"
+                        stroke="#203656"
+                        stroke-width="1.125"></path>
+                      <path
+                        d="M6.78955 8.89355C6.78955 9.30777 6.45376 9.64355 6.03955 9.64355C5.62534 9.64355 5.28955 9.30777 5.28955 8.89355C5.28955 8.47934 5.62534 8.14355 6.03955 8.14355C6.45376 8.14355 6.78955 8.47934 6.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M9.78955 8.89355C9.78955 9.30777 9.45376 9.64355 9.03955 9.64355C8.62534 9.64355 8.28955 9.30777 8.28955 8.89355C8.28955 8.47934 8.62534 8.14355 9.03955 8.14355C9.45376 8.14355 9.78955 8.47934 9.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M12.7896 8.89355C12.7896 9.30777 12.4538 9.64355 12.0396 9.64355C11.6253 9.64355 11.2896 9.30777 11.2896 8.89355C11.2896 8.47934 11.6253 8.14355 12.0396 8.14355C12.4538 8.14355 12.7896 8.47934 12.7896 8.89355Z"
+                        fill="#203656"></path>
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_75_336">
+                        <rect width="18" height="18" fill="white"></rect>
+                      </clipPath>
+                    </defs>
+                  </svg>
+                  <span>2</span>
+                  <p>Komentiraj</p>
+                </a>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M5.4425 9.1325L10.565 12.1175M10.5575 3.8825L5.4425 6.8675M14.75 2.75C14.75 3.99264 13.7426 5 12.5 5C11.2574 5 10.25 3.99264 10.25 2.75C10.25 1.50736 11.2574 0.5 12.5 0.5C13.7426 0.5 14.75 1.50736 14.75 2.75ZM5.75 8C5.75 9.24264 4.74264 10.25 3.5 10.25C2.25736 10.25 1.25 9.24264 1.25 8C1.25 6.75736 2.25736 5.75 3.5 5.75C4.74264 5.75 5.75 6.75736 5.75 8ZM14.75 13.25C14.75 14.4926 13.7426 15.5 12.5 15.5C11.2574 15.5 10.25 14.4926 10.25 13.25C10.25 12.0074 11.2574 11 12.5 11C13.7426 11 14.75 12.0074 14.75 13.25Z"
+                      stroke="#203656"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </svg>
+                  <span>5</span>
+                  <p>Deli</p>
+                </a>
+              </div>
+            </div>
+
+            <div class="comments__comment">
+              <div class="comments__comment-top">
+                <div class="comments__comment-user" style="gap: 10px">
+                  <img
+                    src="m8.png"
+                    alt="Komentarji"
+                    style="object-fit: cover; filter: blur(5px)"
+                    class="b-error"
+                    loading="lazy"
+                    decoding="async" />
+                  <div class="comments__comment-info">
+                    <div class="comments__comment-name">Ana Kranjc</div>
+                    <div class="comments__comment-time">
+                      <span offset="-2" class="alx-date"></span>
+                    </div>
+                  </div>
+                </div>
+                <a href="#">
+                  <svg
+                    width="22"
+                    height="6"
+                    viewBox="0 0 22 6"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11 1C12.1046 1 13 1.89543 13 3C13 4.10457 12.1046 5 11 5C9.89543 5 9 4.10457 9 3C9 1.89543 9.89543 1 11 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M3 1C4.10457 1 5 1.89543 5 3C5 4.10457 4.10457 5 3 5C1.89543 5 1 4.10457 1 3C1 1.89543 1.89543 1 3 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M19 1C20.1046 1 21 1.89543 21 3C21 4.10457 20.1046 5 19 5C17.8954 5 17 4.10457 17 3C17 1.89543 17.8954 1 19 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                  </svg>
+                </a>
+              </div>
+              <div class="comments__comment-main">
+                Zelo dober izdelek po dostopni ceni in z naravno formulo. Po dveh
+                tednih uporabe moje oči niso več suhe, nimam več občutka pritiska
+                in spet lahko berem brez glavobola. Brez stranskih učinkov, v nasprotju
+                s številnimi kapljicami, ki sem jih poskusila prej.
+              </div>
+              <div class="comments__comment-bottom">
+                <div class="comments__comment-like">
+                  <svg
+                    width="16"
+                    height="14"
+                    viewBox="0 0 16 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M7.99486 1.85186C6.49535 0.0987999 3.99481 -0.372768 2.11602 1.23251C0.237233 2.83779 -0.0272743 5.52173 1.44815 7.4203C2.67486 8.99883 6.38733 12.3281 7.60408 13.4056C7.7402 13.5262 7.80827 13.5865 7.88766 13.6101C7.95695 13.6308 8.03277 13.6308 8.10207 13.6101C8.18146 13.5865 8.24952 13.5262 8.38565 13.4056C9.6024 12.3281 13.3149 8.99883 14.5416 7.4203C16.017 5.52173 15.7848 2.8209 13.8737 1.23251C11.9626 -0.355882 9.49438 0.0987999 7.99486 1.85186Z"
+                      fill="#E00041"></path>
+                  </svg>
+                  <span>101</span>
+                  <p>Všeč mi je</p>
+                </div>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_75_336)">
+                      <path
+                        d="M14.3208 14.3033C12.6171 16.007 9.00407 17.4801 6.07172 15.6679C5.90853 15.5671 5.82694 15.5167 5.76524 15.4922C5.64728 15.4455 5.55783 15.432 5.43133 15.4418C5.36517 15.4469 5.29021 15.4663 5.1403 15.5052C4.19695 15.7497 3.72528 15.8719 3.38547 15.8028C2.79569 15.6827 2.33477 15.2218 2.21474 14.632C2.14558 14.2922 2.26784 13.8206 2.51234 12.8772C2.55121 12.7273 2.57064 12.6523 2.57573 12.5859C2.58544 12.4594 2.57165 12.3689 2.52471 12.251C2.50008 12.1892 2.44973 12.1082 2.34902 11.9461C0.530667 9.02017 1.93792 5.47299 3.71421 3.6967C6.64314 0.767767 11.3919 0.767767 14.3208 3.6967C17.2497 6.62563 17.2497 11.3744 14.3208 14.3033Z"
+                        stroke="#203656"
+                        stroke-width="1.125"></path>
+                      <path
+                        d="M6.78955 8.89355C6.78955 9.30777 6.45376 9.64355 6.03955 9.64355C5.62534 9.64355 5.28955 9.30777 5.28955 8.89355C5.28955 8.47934 5.62534 8.14355 6.03955 8.14355C6.45376 8.14355 6.78955 8.47934 6.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M9.78955 8.89355C9.78955 9.30777 9.45376 9.64355 9.03955 9.64355C8.62534 9.64355 8.28955 9.30777 8.28955 8.89355C8.28955 8.47934 8.62534 8.14355 9.03955 8.14355C9.45376 8.14355 9.78955 8.47934 9.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M12.7896 8.89355C12.7896 9.30777 12.4538 9.64355 12.0396 9.64355C11.6253 9.64355 11.2896 9.30777 11.2896 8.89355C11.2896 8.47934 11.6253 8.14355 12.0396 8.14355C12.4538 8.14355 12.7896 8.47934 12.7896 8.89355Z"
+                        fill="#203656"></path>
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_75_336">
+                        <rect width="18" height="18" fill="white"></rect>
+                      </clipPath>
+                    </defs>
+                  </svg>
+                  <span>0</span>
+                  <p>Komentiraj</p>
+                </a>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M5.4425 9.1325L10.565 12.1175M10.5575 3.8825L5.4425 6.8675M14.75 2.75C14.75 3.99264 13.7426 5 12.5 5C11.2574 5 10.25 3.99264 10.25 2.75C10.25 1.50736 11.2574 0.5 12.5 0.5C13.7426 0.5 14.75 1.50736 14.75 2.75ZM5.75 8C5.75 9.24264 4.74264 10.25 3.5 10.25C2.25736 10.25 1.25 9.24264 1.25 8C1.25 6.75736 2.25736 5.75 3.5 5.75C4.74264 5.75 5.75 6.75736 5.75 8ZM14.75 13.25C14.75 14.4926 13.7426 15.5 12.5 15.5C11.2574 15.5 10.25 14.4926 10.25 13.25C10.25 12.0074 11.2574 11 12.5 11C13.7426 11 14.75 12.0074 14.75 13.25Z"
+                      stroke="#203656"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </svg>
+                  <span>1</span>
+                  <p>Deli</p>
+                </a>
+              </div>
+            </div>
+
+            <div class="comments__comment">
+              <div class="comments__comment-top">
+                <div class="comments__comment-user" style="gap: 10px">
+                  <img
+                    src="m9.png"
+                    alt="Komentarji"
+                    style="object-fit: cover; filter: blur(5px)"
+                    class="b-error"
+                    loading="lazy"
+                    decoding="async" />
+                  <div class="comments__comment-info">
+                    <div class="comments__comment-name">Irena Mlakar</div>
+                    <div class="comments__comment-time">
+                      <span offset="-2" class="alx-date"></span>
+                    </div>
+                  </div>
+                </div>
+                <a href="#">
+                  <svg
+                    width="22"
+                    height="6"
+                    viewBox="0 0 22 6"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11 1C12.1046 1 13 1.89543 13 3C13 4.10457 12.1046 5 11 5C9.89543 5 9 4.10457 9 3C9 1.89543 9.89543 1 11 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M3 1C4.10457 1 5 1.89543 5 3C5 4.10457 4.10457 5 3 5C1.89543 5 1 4.10457 1 3C1 1.89543 1.89543 1 3 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M19 1C20.1046 1 21 1.89543 21 3C21 4.10457 20.1046 5 19 5C17.8954 5 17 4.10457 17 3C17 1.89543 17.8954 1 19 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                  </svg>
+                </a>
+              </div>
+              <div class="comments__comment-main">
+                Cannabis Oil sem naročila po spletu po dobri ceni in opravila celotno kuro. Zdaj spet
+                jasno vidim prometne znake in lahko zjutraj berem časopis brez očal. Na
+                splošno čutim ogromno izboljšanje vida.
+              </div>
+              <div class="comments__comment-bottom">
+                <div class="comments__comment-like">
+                  <svg
+                    width="16"
+                    height="14"
+                    viewBox="0 0 16 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M7.99486 1.85186C6.49535 0.0987999 3.99481 -0.372768 2.11602 1.23251C0.237233 2.83779 -0.0272743 5.52173 1.44815 7.4203C2.67486 8.99883 6.38733 12.3281 7.60408 13.4056C7.7402 13.5262 7.80827 13.5865 7.88766 13.6101C7.95695 13.6308 8.03277 13.6308 8.10207 13.6101C8.18146 13.5865 8.24952 13.5262 8.38565 13.4056C9.6024 12.3281 13.3149 8.99883 14.5416 7.4203C16.017 5.52173 15.7848 2.8209 13.8737 1.23251C11.9626 -0.355882 9.49438 0.0987999 7.99486 1.85186Z"
+                      fill="#E00041"></path>
+                  </svg>
+                  <span>70</span>
+                  <p>Všeč mi je</p>
+                </div>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_75_336)">
+                      <path
+                        d="M14.3208 14.3033C12.6171 16.007 9.00407 17.4801 6.07172 15.6679C5.90853 15.5671 5.82694 15.5167 5.76524 15.4922C5.64728 15.4455 5.55783 15.432 5.43133 15.4418C5.36517 15.4469 5.29021 15.4663 5.1403 15.5052C4.19695 15.7497 3.72528 15.8719 3.38547 15.8028C2.79569 15.6827 2.33477 15.2218 2.21474 14.632C2.14558 14.2922 2.26784 13.8206 2.51234 12.8772C2.55121 12.7273 2.57064 12.6523 2.57573 12.5859C2.58544 12.4594 2.57165 12.3689 2.52471 12.251C2.50008 12.1892 2.44973 12.1082 2.34902 11.9461C0.530667 9.02017 1.93792 5.47299 3.71421 3.6967C6.64314 0.767767 11.3919 0.767767 14.3208 3.6967C17.2497 6.62563 17.2497 11.3744 14.3208 14.3033Z"
+                        stroke="#203656"
+                        stroke-width="1.125"></path>
+                      <path
+                        d="M6.78955 8.89355C6.78955 9.30777 6.45376 9.64355 6.03955 9.64355C5.62534 9.64355 5.28955 9.30777 5.28955 8.89355C5.28955 8.47934 5.62534 8.14355 6.03955 8.14355C6.45376 8.14355 6.78955 8.47934 6.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M9.78955 8.89355C9.78955 9.30777 9.45376 9.64355 9.03955 9.64355C8.62534 9.64355 8.28955 9.30777 8.28955 8.89355C8.28955 8.47934 8.62534 8.14355 9.03955 8.14355C9.45376 8.14355 9.78955 8.47934 9.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M12.7896 8.89355C12.7896 9.30777 12.4538 9.64355 12.0396 9.64355C11.6253 9.64355 11.2896 9.30777 11.2896 8.89355C11.2896 8.47934 11.6253 8.14355 12.0396 8.14355C12.4538 8.14355 12.7896 8.47934 12.7896 8.89355Z"
+                        fill="#203656"></path>
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_75_336">
+                        <rect width="18" height="18" fill="white"></rect>
+                      </clipPath>
+                    </defs>
+                  </svg>
+                  <span>0</span>
+                  <p>Komentiraj</p>
+                </a>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M5.4425 9.1325L10.565 12.1175M10.5575 3.8825L5.4425 6.8675M14.75 2.75C14.75 3.99264 13.7426 5 12.5 5C11.2574 5 10.25 3.99264 10.25 2.75C10.25 1.50736 11.2574 0.5 12.5 0.5C13.7426 0.5 14.75 1.50736 14.75 2.75ZM5.75 8C5.75 9.24264 4.74264 10.25 3.5 10.25C2.25736 10.25 1.25 9.24264 1.25 8C1.25 6.75736 2.25736 5.75 3.5 5.75C4.74264 5.75 5.75 6.75736 5.75 8ZM14.75 13.25C14.75 14.4926 13.7426 15.5 12.5 15.5C11.2574 15.5 10.25 14.4926 10.25 13.25C10.25 12.0074 11.2574 11 12.5 11C13.7426 11 14.75 12.0074 14.75 13.25Z"
+                      stroke="#203656"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </svg>
+                  <span>0</span>
+                  <p>Deli</p>
+                </a>
+              </div>
+            </div>
+
+            <div class="comments__comment">
+              <div class="comments__comment-top">
+                <div class="comments__comment-user" style="gap: 10px">
+                  <img
+                    src="m7.png"
+                    alt="Komentarji"
+                    style="object-fit: cover; filter: blur(5px)"
+                    class="b-error"
+                    loading="lazy"
+                    decoding="async" />
+                  <div class="comments__comment-info">
+                    <div class="comments__comment-name">Nikolaj Vidmar</div>
+                    <div class="comments__comment-time">
+                      <span offset="-3" class="alx-date"></span>
+                    </div>
+                  </div>
+                </div>
+                <a href="#">
+                  <svg
+                    width="22"
+                    height="6"
+                    viewBox="0 0 22 6"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11 1C12.1046 1 13 1.89543 13 3C13 4.10457 12.1046 5 11 5C9.89543 5 9 4.10457 9 3C9 1.89543 9.89543 1 11 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M3 1C4.10457 1 5 1.89543 5 3C5 4.10457 4.10457 5 3 5C1.89543 5 1 4.10457 1 3C1 1.89543 1.89543 1 3 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M19 1C20.1046 1 21 1.89543 21 3C21 4.10457 20.1046 5 19 5C17.8954 5 17 4.10457 17 3C17 1.89543 17.8954 1 19 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                  </svg>
+                </a>
+              </div>
+              <div class="comments__comment-main">
+                Najvarnejši in najučinkovitejši izdelek za vid, kar sem jih kdaj preizkusil. Jemljem ga,
+                da ohranim svojo vidno samostojnost in lahko sam hodim po nakupih
+                in k zdravniku. Pri svojih letih nisem pričakoval čudežev, lahko pa rečem, da so
+                rezultati zelo dobri.
+               <!-- <br />
+                <img
+                  src="o2.jpg"
+                  style="width: 200px; height: auto"
+                  alt="Starejši moški po tretmaju Cannabis Oil" /> -->
+              </div>
+              <div class="comments__comment-bottom">
+                <div class="comments__comment-like">
+                  <svg
+                    width="16"
+                    height="14"
+                    viewBox="0 0 16 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M7.99486 1.85186C6.49535 0.0987999 3.99481 -0.372768 2.11602 1.23251C0.237233 2.83779 -0.0272743 5.52173 1.44815 7.4203C2.67486 8.99883 6.38733 12.3281 7.60408 13.4056C7.7402 13.5262 7.80827 13.5865 7.88766 13.6101C7.95695 13.6308 8.03277 13.6308 8.10207 13.6101C8.18146 13.5865 8.24952 13.5262 8.38565 13.4056C9.6024 12.3281 13.3149 8.99883 14.5416 7.4203C16.017 5.52173 15.7848 2.8209 13.8737 1.23251C11.9626 -0.355882 9.49438 0.0987999 7.99486 1.85186Z"
+                      fill="#E00041"></path>
+                  </svg>
+                  <span>130</span>
+                  <p>Všeč mi je</p>
+                </div>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_75_336)">
+                      <path
+                        d="M14.3208 14.3033C12.6171 16.007 9.00407 17.4801 6.07172 15.6679C5.90853 15.5671 5.82694 15.5167 5.76524 15.4922C5.64728 15.4455 5.55783 15.432 5.43133 15.4418C5.36517 15.4469 5.29021 15.4663 5.1403 15.5052C4.19695 15.7497 3.72528 15.8719 3.38547 15.8028C2.79569 15.6827 2.33477 15.2218 2.21474 14.632C2.14558 14.2922 2.26784 13.8206 2.51234 12.8772C2.55121 12.7273 2.57064 12.6523 2.57573 12.5859C2.58544 12.4594 2.57165 12.3689 2.52471 12.251C2.50008 12.1892 2.44973 12.1082 2.34902 11.9461C0.530667 9.02017 1.93792 5.47299 3.71421 3.6967C6.64314 0.767767 11.3919 0.767767 14.3208 3.6967C17.2497 6.62563 17.2497 11.3744 14.3208 14.3033Z"
+                        stroke="#203656"
+                        stroke-width="1.125"></path>
+                      <path
+                        d="M6.78955 8.89355C6.78955 9.30777 6.45376 9.64355 6.03955 9.64355C5.62534 9.64355 5.28955 9.30777 5.28955 8.89355C5.28955 8.47934 5.62534 8.14355 6.03955 8.14355C6.45376 8.14355 6.78955 8.47934 6.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M9.78955 8.89355C9.78955 9.30777 9.45376 9.64355 9.03955 9.64355C8.62534 9.64355 8.28955 9.30777 8.28955 8.89355C8.28955 8.47934 8.62534 8.14355 9.03955 8.14355C9.45376 8.14355 9.78955 8.47934 9.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M12.7896 8.89355C12.7896 9.30777 12.4538 9.64355 12.0396 9.64355C11.6253 9.64355 11.2896 9.30777 11.2896 8.89355C11.2896 8.47934 11.6253 8.14355 12.0396 8.14355C12.4538 8.14355 12.7896 8.47934 12.7896 8.89355Z"
+                        fill="#203656"></path>
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_75_336">
+                        <rect width="18" height="18" fill="white"></rect>
+                      </clipPath>
+                    </defs>
+                  </svg>
+                  <span>3</span>
+                  <p>Komentiraj</p>
+                </a>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M5.4425 9.1325L10.565 12.1175M10.5575 3.8825L5.4425 6.8675M14.75 2.75C14.75 3.99264 13.7426 5 12.5 5C11.2574 5 10.25 3.99264 10.25 2.75C10.25 1.50736 11.2574 0.5 12.5 0.5C13.7426 0.5 14.75 1.50736 14.75 2.75ZM5.75 8C5.75 9.24264 4.74264 10.25 3.5 10.25C2.25736 10.25 1.25 9.24264 1.25 8C1.25 6.75736 2.25736 5.75 3.5 5.75C4.74264 5.75 5.75 6.75736 5.75 8ZM14.75 13.25C14.75 14.4926 13.7426 15.5 12.5 15.5C11.2574 15.5 10.25 14.4926 10.25 13.25C10.25 12.0074 11.2574 11 12.5 11C13.7426 11 14.75 12.0074 14.75 13.25Z"
+                      stroke="#203656"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </svg>
+                  <span>0</span>
+                  <p>Deli</p>
+                </a>
+              </div>
+            </div>
+
+            <div class="comments__comment">
+              <div class="comments__comment-top">
+                <div class="comments__comment-user" style="gap: 10px">
+                  <img
+                    src="m6.png"
+                    alt="Komentarji"
+                    style="object-fit: cover; filter: blur(5px)"
+                    class="b-error"
+                    loading="lazy"
+                    decoding="async" />
+                  <div class="comments__comment-info">
+                    <div class="comments__comment-name">Marko Potočnik</div>
+                    <div class="comments__comment-time">
+                      <span offset="-3" class="alx-date"></span>
+                    </div>
+                  </div>
+                </div>
+                <a href="#">
+                  <svg
+                    width="22"
+                    height="6"
+                    viewBox="0 0 22 6"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M11 1C12.1046 1 13 1.89543 13 3C13 4.10457 12.1046 5 11 5C9.89543 5 9 4.10457 9 3C9 1.89543 9.89543 1 11 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M3 1C4.10457 1 5 1.89543 5 3C5 4.10457 4.10457 5 3 5C1.89543 5 1 4.10457 1 3C1 1.89543 1.89543 1 3 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                    <path
+                      d="M19 1C20.1046 1 21 1.89543 21 3C21 4.10457 20.1046 5 19 5C17.8954 5 17 4.10457 17 3C17 1.89543 17.8954 1 19 1Z"
+                      stroke="#203656"
+                      stroke-width="1.5"></path>
+                  </svg>
+                </a>
+              </div>
+              <div class="comments__comment-main">
+                Vsak človek bi moral skrbeti za vid, ne le za preostalo zdravje. Jemljem
+                <a href="#">Cannabis Oil</a>
+                za ohranjanje zdravih oči in da ne bi postal odvisen od očal ali
+                operacij. Kapsule so naravne in nisem imel nobenih stranskih učinkov.
+              </div>
+              <div class="comments__comment-bottom">
+                <div class="comments__comment-like">
+                  <svg
+                    width="16"
+                    height="14"
+                    viewBox="0 0 16 14"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M7.99486 1.85186C6.49535 0.0987999 3.99481 -0.372768 2.11602 1.23251C0.237233 2.83779 -0.0272743 5.52173 1.44815 7.4203C2.67486 8.99883 6.38733 12.3281 7.60408 13.4056C7.7402 13.5262 7.80827 13.5865 7.88766 13.6101C7.95695 13.6308 8.03277 13.6308 8.10207 13.6101C8.18146 13.5865 8.24952 13.5262 8.38565 13.4056C9.6024 12.3281 13.3149 8.99883 14.5416 7.4203C16.017 5.52173 15.7848 2.8209 13.8737 1.23251C11.9626 -0.355882 9.49438 0.0987999 7.99486 1.85186Z"
+                      fill="#E00041"></path>
+                  </svg>
+                  <span>89</span>
+                  <p>Všeč mi je</p>
+                </div>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="18"
+                    height="18"
+                    viewBox="0 0 18 18"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_75_336)">
+                      <path
+                        d="M14.3208 14.3033C12.6171 16.007 9.00407 17.4801 6.07172 15.6679C5.90853 15.5671 5.82694 15.5167 5.76524 15.4922C5.64728 15.4455 5.55783 15.432 5.43133 15.4418C5.36517 15.4469 5.29021 15.4663 5.1403 15.5052C4.19695 15.7497 3.72528 15.8719 3.38547 15.8028C2.79569 15.6827 2.33477 15.2218 2.21474 14.632C2.14558 14.2922 2.26784 13.8206 2.51234 12.8772C2.55121 12.7273 2.57064 12.6523 2.57573 12.5859C2.58544 12.4594 2.57165 12.3689 2.52471 12.251C2.50008 12.1892 2.44973 12.1082 2.34902 11.9461C0.530667 9.02017 1.93792 5.47299 3.71421 3.6967C6.64314 0.767767 11.3919 0.767767 14.3208 3.6967C17.2497 6.62563 17.2497 11.3744 14.3208 14.3033Z"
+                        stroke="#203656"
+                        stroke-width="1.125"></path>
+                      <path
+                        d="M6.78955 8.89355C6.78955 9.30777 6.45376 9.64355 6.03955 9.64355C5.62534 9.64355 5.28955 9.30777 5.28955 8.89355C5.28955 8.47934 5.62534 8.14355 6.03955 8.14355C6.45376 8.14355 6.78955 8.47934 6.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M9.78955 8.89355C9.78955 9.30777 9.45376 9.64355 9.03955 9.64355C8.62534 9.64355 8.28955 9.30777 8.28955 8.89355C8.28955 8.47934 8.62534 8.14355 9.03955 8.14355C9.45376 8.14355 9.78955 8.47934 9.78955 8.89355Z"
+                        fill="#203656"></path>
+                      <path
+                        d="M12.7896 8.89355C12.7896 9.30777 12.4538 9.64355 12.0396 9.64355C11.6253 9.64355 11.2896 9.30777 11.2896 8.89355C11.2896 8.47934 11.6253 8.14355 12.0396 8.14355C12.4538 8.14355 12.7896 8.47934 12.7896 8.89355Z"
+                        fill="#203656"></path>
+                    </g>
+                    <defs>
+                      <clipPath id="clip0_75_336">
+                        <rect width="18" height="18" fill="white"></rect>
+                      </clipPath>
+                    </defs>
+                  </svg>
+                  <span>1</span>
+                  <p>Komentiraj</p>
+                </a>
+                <a href="#" class="comments__comment-link">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M5.4425 9.1325L10.565 12.1175M10.5575 3.8825L5.4425 6.8675M14.75 2.75C14.75 3.99264 13.7426 5 12.5 5C11.2574 5 10.25 3.99264 10.25 2.75C10.25 1.50736 11.2574 0.5 12.5 0.5C13.7426 0.5 14.75 1.50736 14.75 2.75ZM5.75 8C5.75 9.24264 4.74264 10.25 3.5 10.25C2.25736 10.25 1.25 9.24264 1.25 8C1.25 6.75736 2.25736 5.75 3.5 5.75C4.74264 5.75 5.75 6.75736 5.75 8ZM14.75 13.25C14.75 14.4926 13.7426 15.5 12.5 15.5C11.2574 15.5 10.25 14.4926 10.25 13.25C10.25 12.0074 11.2574 11 12.5 11C13.7426 11 14.75 12.0074 14.75 13.25Z"
+                      stroke="#203656"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"></path>
+                  </svg>
+                  <span>5</span>
+                  <p>Deli</p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <style>
+          @media (min-width: 600px) {
+            .comments__container {
+              width: 50%;
+            }
+          }
+          .comments {
+            justify-items: center;
+          }
+        </style>
+      </main>
+    </div>
+
+    <footer class="footer"></footer>
+
+    <style>
+      .fb-comments-wrapper {
+        display: none;
+      }
+    </style>
+
+    <a id="cta-offer" class="cta-offer" href="#" rel="nofollow">Pridobite ponudbo</a>
+    <style>
+      .cta-offer {
+        position: fixed;
+        bottom: 16px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 9999;
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 14px 20px;
+        background: #e53935;
+        color: #fff;
+        font-weight: 700;
+        font-size: 18px;
+        border-radius: 8px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        text-decoration: none;
+        width: 300px !important;
+        height: 70px !important;
+      }
+      .cta-offer.show {
+        display: flex;
+        animation: cta-pop 0.35s ease;
+      }
+      @keyframes cta-pop {
+        from {
+          transform: translateX(-50%) scale(0.9);
+          opacity: 0.2;
+        }
+        to {
+          transform: translateX(-50%) scale(1);
+          opacity: 1;
+        }
+      }
+      @media (max-width: 480px) {
+        .cta-offer {
+          font-size: 16px;
+          padding: 12px 16px;
+          bottom: 12px;
+        }
+      }
+    </style>
+    <script src="video.js"></script>
+    <script src="fix_block.js" data-timer="00.00"></script>
+    <script src="integrations/js/utils.js"></script>
+    <script src="com_slide.js"></script>
+    <script src="back.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        window.vitBack(
+          "{current_domain}/{campaign_alias}?fbclid={fbclid}&utm_campaign={utm_campaign}&utm_source={utm_source}&utm_placement={utm_placement}&pixel={pixel}&adset_name={adset_name}&ad_name={ad_name}&sub2={sub2}&pass={pass}&dm=1&L={landing_id}",
+          true,
+        );
+      });
+    </script>
+  </body>
+</html>
